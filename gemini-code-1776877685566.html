@@ -1,0 +1,151 @@
+<style>
+    /* CORE DARK THEME */
+    :root {
+        --neon-green: #00ff88;
+        --dark-bg: #0d1117;
+        --card-bg: #161b22;
+        --text-gray: #8b949e;
+    }
+
+    .green-lab-wrapper {
+        background-color: var(--dark-bg);
+        color: #c9d1d9;
+        font-family: 'Segoe UI', Tahoma, sans-serif;
+        margin: 0;
+        line-height: 1.6;
+        min-height: 100vh;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        background: radial-gradient(circle at top, #1a2a22 0%, var(--dark-bg) 80%);
+        padding: 80px 20px;
+        text-align: center;
+        border-bottom: 2px solid var(--neon-green);
+    }
+
+    .hero h1 {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+        margin: 0;
+        color: #ffffff;
+        text-shadow: 0 0 15px rgba(0, 255, 136, 0.3);
+    }
+
+    .tagline {
+        color: var(--neon-green);
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        display: block;
+    }
+
+    /* ACCOLADES STRIP */
+    .accolades {
+        background: var(--card-bg);
+        padding: 30px 10px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 30px;
+        border-bottom: 1px solid #30363d;
+    }
+
+    .badge { text-align: center; min-width: 120px; }
+    .badge b { font-size: 1.8rem; display: block; color: var(--neon-green); }
+    .badge span { font-size: 0.75rem; color: var(--text-gray); text-transform: uppercase; }
+
+    /* CONTENT SECTION */
+    .content-area {
+        max-width: 800px;
+        margin: 40px auto;
+        padding: 30px;
+        background: var(--card-bg);
+        border-radius: 12px;
+        border: 1px solid #30363d;
+    }
+
+    h2 { border-left: 5px solid var(--neon-green); padding-left: 15px; color: #fff; margin-top: 30px; }
+
+    /* DEVELOPER INFO SECTION */
+    .dev-info {
+        background: rgba(0, 255, 136, 0.05);
+        border-radius: 8px;
+        padding: 20px;
+        margin-top: 20px;
+        border: 1px solid rgba(0, 255, 136, 0.2);
+    }
+    .info-row { margin-bottom: 8px; font-size: 1.05rem; }
+    .info-label { color: var(--neon-green); font-weight: bold; width: 140px; display: inline-block; }
+
+    .project-list { list-style: none; padding: 0; margin-top: 20px; }
+    .project-item { 
+        margin-bottom: 15px; 
+        padding: 15px; 
+        background: var(--dark-bg); 
+        border-radius: 8px;
+        border-left: 2px solid transparent;
+        transition: 0.3s;
+    }
+    .project-item:hover { border-left: 2px solid var(--neon-green); transform: translateX(5px); }
+
+    /* ACTION BUTTON */
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 30px;
+        background-color: var(--neon-green);
+        color: #0d1117;
+        text-decoration: none;
+        font-weight: bold;
+        border-radius: 4px;
+        transition: 0.3s;
+    }
+    .btn:hover { box-shadow: 0 0 20px rgba(0, 255, 136, 0.4); transform: scale(1.02); }
+
+    footer { text-align: center; padding: 40px; color: #484f58; font-size: 0.85rem; }
+</style>
+
+<div class="green-lab-wrapper">
+    <div class="hero">
+        <span class="tagline">Experimental Lab</span>
+        <h1>GREEN LAB STUDIO</h1>
+        <p style="color: var(--text-gray); margin-top: 15px;">Elite Development & Professional Game Scripting</p>
+    </div>
+
+    <div class="accolades">
+        <div class="badge"><b>100%</b><span>JS Scripting</span></div>
+        <div class="badge"><b>Elite</b><span>UI/UX Design</span></div>
+        <div class="badge"><b>Verified</b><span>Pro Developer</span></div>
+    </div>
+
+    <div class="content-area">
+        <h2>About the Studio</h2>
+        <p>From a dedicated content developer to a professional game developer, <strong>Green Lab Studio</strong> is a technical powerhouse. I use a clean, high-performance stack of HTML, CSS, and JavaScript to build interactive digital worlds.</p>
+        
+        <h2>Developer Profile</h2>
+        <div class="dev-info">
+            <div class="info-row"><span class="info-label">Developer Name:</span> Gourab Saha</div>
+            <div class="info-row"><span class="info-label">Developer Age:</span> 31</div>
+            <div class="info-row"><span class="info-label">Developer Email:</span> <a href="mailto:gourabmotolenovo@gmail.com" style="color: #fff; text-decoration: none;">gourabmotolenovo@gmail.com</a></div>
+        </div>
+
+        <h2>Current Operations</h2>
+        <ul class="project-list">
+            <li class="project-item">
+                <strong style="color: var(--neon-green);">Maritime Combat:</strong> High-vibrancy action with predatory AI chasing logic.
+            </li>
+            <li class="project-item">
+                <strong style="color: var(--neon-green);">Blue Platinum Mission:</strong> A multi-act tactical spy narrative game.
+            </li>
+        </ul>
+
+        <div style="text-align: center; margin-top: 40px;">
+            <a href="https://github.com/gourabs289-maker" class="btn">VISIT GITHUB LAB</a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Green Lab Studio | Professional Identity Page
+    </footer>
+</div>
